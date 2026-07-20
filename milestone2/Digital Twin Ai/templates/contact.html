@@ -1,0 +1,202 @@
+{% extends "base.html" %}
+{% block extra_css %}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f5f7fc;
+}
+
+.contact{
+    width:90%;
+    margin:50px auto;
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+}
+
+.contact-form{
+    width:60%;
+}
+
+.contact-info{
+    width:35%;
+}
+
+h2{
+    font-size:32px;
+    margin-bottom:10px;
+    color:#222;
+}
+
+h2 i{
+    color:#3b82f6;
+}
+
+.contact-form p{
+    color:#777;
+    margin-bottom:30px;
+}
+
+label{
+    display:block;
+    margin:20px 0 8px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:16px;
+    margin-top:30px;
+    border:none;
+    border-radius:40px;
+    background:linear-gradient(to right,#3b82f6,#7c3aed);
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.info{
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    margin:25px 0;
+    font-size:18px;
+}
+
+.info i{
+    color:#3b82f6;
+    font-size:20px;
+    margin-top:3px;
+}
+
+hr{
+    margin:25px 0;
+    border:1px solid #ddd;
+}
+
+.social i{
+    font-size:28px;
+    margin-right:20px;
+    color:#555;
+    cursor:pointer;
+}
+
+.social i:hover{
+    color:#3b82f6;
+}
+
+@media(max-width:768px){
+
+.contact{
+    flex-direction:column;
+}
+
+.contact-form,
+.contact-info{
+    width:100%;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<section class="contact">
+
+<div class="contact-form">
+
+<h2><i class="fas fa-envelope"></i> Get in Touch</h2>
+
+<p>Have a question, suggestion, or feedback? We'd love to hear from you.</p>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Your name">
+
+<label>Email Address</label>
+<input type="email" placeholder="you@example.com">
+
+<label>Subject</label>
+<input type="text" placeholder="What's this about?">
+
+<label>Message</label>
+<textarea rows="6" placeholder="Write your message here..."></textarea>
+
+<button>
+<i class="fas fa-paper-plane"></i> Send Message
+</button>
+
+</form>
+
+</div>
+
+<div class="contact-info">
+
+<h2><i class="fas fa-address-card"></i> Contact Information</h2>
+
+<div class="info">
+<i class="fas fa-envelope"></i>
+<span>support@digitaltwin.ai</span>
+</div>
+
+<div class="info">
+<i class="fas fa-phone"></i>
+<span>+91 98765 43210</span>
+</div>
+
+<div class="info">
+<i class="fas fa-location-dot"></i>
+<span>Digital Twin AI Inc.<br>Bangalore, India</span>
+</div>
+
+<div class="info">
+<i class="fas fa-clock"></i>
+<span>Mon–Fri, 9:00 AM – 6:00 PM IST</span>
+</div>
+
+<hr>
+
+<p>We usually respond within 24 hours.</p>
+
+<br>
+
+<div class="social">
+<i class="fab fa-twitter"></i>
+<i class="fab fa-linkedin"></i>
+<i class="fab fa-github"></i>
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}
